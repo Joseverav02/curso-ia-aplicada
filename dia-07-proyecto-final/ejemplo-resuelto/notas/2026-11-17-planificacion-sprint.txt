@@ -1,0 +1,13 @@
+planificación sprint 24 - martes 17 nov
+están: Marta (PO), Javi, Lucía, Pablo, Sofía (QA). Diego no viene (vacaciones)
+
+- revisamos lo q quedó del sprint 23: el export a PDF no se terminó, se pasa a este
+- Marta dice q lo más importante es lo del login con Apple que falla en iOS, hay muchas quejas. Pablo lo coge, cree q son 3 días
+- lista de espera del restaurante: Javi + Lucía, lo dividen backend/front. Lucía dice q necesita los diseños de Figma, Marta se los pasa hoy
+- Sofía pide q haya entorno de pruebas estable antes del jueves q si no no le da tiempo a probar. Pablo dice q lo mira pero no promete
+- se habla de migrar a node 24, se decide NO hacerlo este sprint, demasiado riesgo
+- export PDF: lo termina Javi cuando acabe lo de la lista de espera, si no da tiempo se queda fuera
+- retro del sprint el viernes 27 a las 12
+- demo a cliente el 4 de diciembre. Marta prepara la presentación
+- Sofía: plan de pruebas de la lista de espera para el miércoles
+- dudas: ¿la lista de espera tiene que mandar SMS? nadie lo sabe, Marta lo pregunta al cliente

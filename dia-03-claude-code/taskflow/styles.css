@@ -1,0 +1,118 @@
+:root {
+  --fondo: #f6f7fb;
+  --tarjeta: #ffffff;
+  --texto: #1f2430;
+  --suave: #6b7280;
+  --borde: #e3e6ee;
+  --primario: #4f46e5;
+  --alta: #dc2626;
+  --media: #d97706;
+  --baja: #059669;
+  --vencida: #fee2e2;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+}
+
+.app {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.cabecera {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+h1 { margin: 0 0 16px; font-size: 2rem; }
+
+.estadisticas { color: var(--suave); margin: 0; }
+
+.formulario {
+  display: grid;
+  grid-template-columns: 1fr auto auto auto;
+  gap: 8px;
+}
+
+input, select, button {
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: var(--tarjeta);
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.formulario button[type="submit"] {
+  background: var(--primario);
+  color: white;
+  border-color: var(--primario);
+}
+
+.error { color: var(--alta); min-height: 1.2em; margin: 6px 0; }
+
+.controles {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.filtro.activo {
+  background: var(--primario);
+  color: white;
+  border-color: var(--primario);
+}
+
+.lista { list-style: none; padding: 0; margin: 0; }
+
+.tarea {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin-bottom: 8px;
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+}
+
+.tarea.completada .titulo { text-decoration: line-through; color: var(--suave); }
+.tarea.vencida { background: var(--vencida); }
+
+.titulo { flex: 1; }
+
+.etiqueta {
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  color: white;
+}
+.etiqueta.alta { background: var(--alta); }
+.etiqueta.media { background: var(--media); }
+.etiqueta.baja { background: var(--baja); }
+
+.fecha { font-size: 0.85rem; color: var(--suave); }
+
+.borrar {
+  border: none;
+  background: transparent;
+  color: var(--suave);
+  font-size: 1.1rem;
+}
+.borrar:hover { color: var(--alta); }
+
+.vacio { text-align: center; color: var(--suave); }

@@ -1,0 +1,5 @@
+ID: T-2048
+De: sarah.jones@brightlabs.example
+Asunto: Login loop on Safari
+
+Hi, on Safari 19 (macOS) I get redirected back to the login page right after entering my password. Works fine on Chrome. Could you look into it?

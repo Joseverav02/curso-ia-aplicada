@@ -1,0 +1,10 @@
+{
+  "name": "kit-curso",
+  "version": "1.0.0",
+  "description": "Kit del curso de IA aplicada: skills para explicar cambios y generar notas de versión, subagente revisor y hooks de seguridad y aviso para Windows.",
+  "author": {
+    "name": "Curso IA Aplicada"
+  },
+  "license": "MIT",
+  "keywords":["curso", "revision", "notas-de-version", "windows"]
+}

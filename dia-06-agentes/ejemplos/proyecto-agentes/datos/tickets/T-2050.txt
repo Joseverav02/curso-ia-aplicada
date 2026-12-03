@@ -1,0 +1,5 @@
+ID: T-2050
+De: compras@hoteles-luz.example
+Asunto: Presupuesto para 200 usuarios
+
+Somos una cadena de 12 hoteles y nos interesa el plan Empresa para unos 200 usuarios. ¿Podéis enviarnos un presupuesto y opciones de facturación anual?

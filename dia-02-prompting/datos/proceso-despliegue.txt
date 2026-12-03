@@ -1,0 +1,7 @@
+Así desplegamos una nueva versión en el equipo (transcripción de una reunión, sin editar):
+
+Bueno, pues cuando un desarrollador termina una funcionalidad la sube a su rama y abre una pull request. Automáticamente se lanzan los tests unitarios y el análisis de código; si algo falla, vuelve al desarrollador y lo arregla. Si pasa, otra persona del equipo hace la revisión de código, que puede pedir cambios, y entonces otra vez al desarrollador. Cuando la revisión está aprobada se fusiona con la rama develop y eso despliega solo en el entorno de integración.
+
+En integración, QA hace las pruebas funcionales. Si encuentra bugs, se abren tickets y vuelven al desarrollador, que los arregla en una rama nueva, y todo el proceso empieza otra vez. Si QA da el visto bueno, el jueves el responsable de release crea la rama release y se despliega en preproducción.
+
+En preproducción se pasan las pruebas de regresión automáticas y una prueba de humo manual. Si algo crítico falla se hace un hotfix directamente sobre la rama release, y si no es crítico se apunta para la siguiente versión. Con todo verde, el producto owner tiene que aprobar el despliegue. Si lo aprueba, el martes siguiente se despliega en producción a las 7 de la mañana y se monitoriza una hora. Si en esa hora hay errores graves se hace rollback a la versión anterior; si no, se da por cerrada la release y se envían las notas de versión a los clientes.

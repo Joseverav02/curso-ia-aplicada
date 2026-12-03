@@ -1,0 +1,5 @@
+ID: T-2049
+De: ana.lopez@colegio-mar.example
+Asunto: Datos personales
+
+Quiero ejercer mi derecho de supresión de datos según el RGPD. Por favor, borrad mi cuenta y todos mis datos y confirmadme cuando esté hecho.

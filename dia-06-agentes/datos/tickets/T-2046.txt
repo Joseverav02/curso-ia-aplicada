@@ -1,0 +1,5 @@
+ID: T-2046
+De: it@farmacias-centro.example
+Asunto: Exportación a Excel con caracteres raros
+
+Cuando exportamos el inventario a Excel, los nombres con tilde salen como 'IbuprofÃ©no'. Antes no pasaba. Versión 4.12.

@@ -1,0 +1,5 @@
+ID: T-2052
+De: rosa@floristeria-rosa.example
+Asunto: todo mal
+
+no va nada

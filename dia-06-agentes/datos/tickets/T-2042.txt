@@ -1,0 +1,5 @@
+ID: T-2042
+De: ops@logistica-norte.example
+Asunto: URGENTE: la app no carga para ningún usuario
+
+Desde las 9:05 ninguno de nuestros 40 conductores puede iniciar sesión en la app. Sale 'Error 503'. Estamos parados. Llamadme al 600 000 000 en cuanto lo veáis.

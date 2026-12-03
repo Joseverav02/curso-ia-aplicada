@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.env
+.env.*
+~$*.pptx
+
+# Material del profesor: se queda solo en local, no se publica
+GUIA-PROFESOR.md
+**/soluciones.md
+presentaciones/
+_build/

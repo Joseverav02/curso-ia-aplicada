@@ -1,0 +1,17 @@
+{
+  "name": "mcp-utilidades",
+  "version": "1.0.0",
+  "description": "Servidor MCP de ejemplo del curso de IA aplicada: validar DNI, generar personas ficticias y contar días laborables",
+  "type": "module",
+  "main": "servidor.mjs",
+  "private": true,
+  "scripts": {
+    "start": "node servidor.mjs",
+    "inspector": "npx @modelcontextprotocol/inspector node servidor.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.0.0"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,17 @@
+retro viernes 27/11
+Marta, Javi, Lucía, Pablo, Sofía, Diego (vuelve hoy)
+
+bien:
+- el login con Apple arreglado en 2 días, menos de lo previsto!!
+- buena comunicación con diseño
+
+mal:
+- el entorno de pruebas se cayó el miércoles otra vez, Sofía perdió medio día
+- muchas reuniones, Lucía dice q no puede concentrarse por las mañanas
+- los tickets llegan sin pasos para reproducir
+
+acciones:
+- Diego investiga por qué se cae el entorno de pruebas. para el miércoles q viene
+- probar "mañanas sin reuniones" de 9 a 12 durante 2 sprints, Marta lo comunica al resto
+- Sofía hace una plantilla de reporte de bugs, y la compartimos
+- alguien tiene q revisar las alertas del entorno, no se decide quién

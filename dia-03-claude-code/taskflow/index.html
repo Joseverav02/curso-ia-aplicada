@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="cabecera">
+      <h1>TaskFlow</h1>
+      <p class="estadisticas" id="estadisticas"></p>
+    </header>
+
+    <form id="form-tarea" class="formulario" autocomplete="off">
+      <input id="titulo" type="text" placeholder="¿Qué hay que hacer?" maxlength="120" aria-label="Título de la tarea">
+      <select id="prioridad" aria-label="Prioridad">
+        <option value="alta">Alta</option>
+        <option value="media" selected>Media</option>
+        <option value="baja">Baja</option>
+      </select>
+      <input id="fecha" type="date" aria-label="Fecha límite">
+      <button type="submit">Añadir</button>
+    </form>
+    <p id="error" class="error" role="alert"></p>
+
+    <section class="controles">
+      <div class="filtros" role="group" aria-label="Filtrar tareas">
+        <button class="filtro activo" data-filtro="todas">Todas</button>
+        <button class="filtro" data-filtro="pendientes">Pendientes</button>
+        <button class="filtro" data-filtro="completadas">Completadas</button>
+      </div>
+      <input id="busqueda" type="search" placeholder="Buscar…" aria-label="Buscar tareas">
+    </section>
+
+    <ul id="lista" class="lista"></ul>
+    <p id="vacio" class="vacio" hidden>No hay tareas que mostrar.</p>
+  </main>
+
+  <script src="tasks.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

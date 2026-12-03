@@ -1,0 +1,5 @@
+ID: T-2044
+De: admin@academia-sol.example
+Asunto: Cobro duplicado
+
+Este mes nos habéis cobrado dos veces la cuota de 49 €. Adjunto el extracto bancario. Por favor, devolved el importe duplicado.

@@ -1,0 +1,5 @@
+ID: T-2041
+De: lucia.martin@clinicavet.example
+Asunto: No puedo descargar las facturas
+
+Hola, desde ayer cuando entro en Facturación y pulso 'Descargar PDF' sale una pantalla en blanco. He probado en Chrome y en Edge. Lo necesito para cerrar el mes el viernes. Gracias.

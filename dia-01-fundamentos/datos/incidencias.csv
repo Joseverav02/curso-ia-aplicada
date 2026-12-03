@@ -1,0 +1,81 @@
+id,fecha_alta,modulo,titulo,severidad,tipo,plataforma,estado,reportado_por,horas_resolucion
+INC-1028,2026-09-01,Pagos,No se muestra el recibo tras pagar,Baja,Seguridad,Android,Abierta,Diego,
+INC-1074,2026-09-04,Perfil,La fecha de nacimiento acepta fechas futuras,Media,Seguridad,Web,Resuelta,Pablo,30
+INC-1006,2026-09-06,Notificaciones,No se puede desactivar el boletín,Media,Interfaz,Android,Cerrada,Luis,36
+INC-1041,2026-09-06,Login,Bloqueo de cuenta tras 2 intentos en vez de 5,Media,Rendimiento,Web,Cerrada,Javier,52
+INC-1070,2026-09-06,Notificaciones,Notificaciones push duplicadas,Baja,Rendimiento,iOS,Resuelta,Sofía,52
+INC-1012,2026-09-07,Carrito,Se duplica el producto al pulsar dos veces 'Añadir',Media,Funcional,Web,Abierta,Marta,
+INC-1024,2026-09-07,Login,Mensaje de error genérico al fallar el 2FA,Media,Seguridad,iOS,Resuelta,Luis,38
+INC-1026,2026-09-10,Login,El botón 'Recordarme' no persiste la sesión,Alta,Seguridad,iOS,En curso,Luis,
+INC-1054,2026-09-10,Login,No se puede iniciar sesión con correo en mayúsculas,Alta,Datos,Web,Resuelta,Sofía,3
+INC-1069,2026-09-10,Informes,Filtro por fechas incluye un día de más,Media,Interfaz,Web,Cerrada,Lucía,17
+INC-1073,2026-09-12,Pagos,El importe en el correo no coincide con el cobrado,Alta,Rendimiento,Android,Cerrada,Javier,18
+INC-1004,2026-09-14,Carrito,Se duplica el producto al pulsar dos veces 'Añadir',Alta,Funcional,Android,Cerrada,Luis,19
+INC-1055,2026-09-14,Pagos,No se muestra el recibo tras pagar,Alta,Seguridad,Web,Cerrada,Marta,24
+INC-1049,2026-09-16,Login,Bloqueo de cuenta tras 2 intentos en vez de 5,Media,Rendimiento,iOS,Cerrada,Sofía,44
+INC-1056,2026-09-16,Perfil,La fecha de nacimiento acepta fechas futuras,Media,Datos,iOS,Resuelta,Pablo,14
+INC-1018,2026-09-17,Perfil,La foto de perfil se ve girada en iOS,Baja,Interfaz,iOS,Resuelta,Diego,116
+INC-1001,2026-09-18,Búsqueda,La búsqueda ignora las tildes,Media,Funcional,iOS,En curso,Luis,
+INC-1035,2026-09-21,Informes,La exportación a CSV corta las filas a 1.000,Baja,Seguridad,iOS,Resuelta,Lucía,144
+INC-1068,2026-09-21,Pagos,Doble cargo al refrescar la página de confirmación,Crítica,Rendimiento,Web,Cerrada,Ana,6
+INC-1025,2026-09-25,Login,Bloqueo de cuenta tras 2 intentos en vez de 5,Baja,Interfaz,iOS,Abierta,Diego,
+INC-1029,2026-09-25,Carrito,Precio con IVA mal redondeado,Media,Datos,iOS,Resuelta,Ana,33
+INC-1034,2026-09-28,Búsqueda,Autocompletado lento con más de 3 letras,Baja,Rendimiento,Android,Abierta,Marta,
+INC-1060,2026-09-28,Login,El botón 'Recordarme' no persiste la sesión,Media,Funcional,Android,Abierta,Sofía,
+INC-1020,2026-09-29,Pagos,Doble cargo al refrescar la página de confirmación,Media,Funcional,Android,Abierta,Ana,
+INC-1027,2026-10-01,Login,El enlace de recuperar contraseña caduca al instante,Baja,Seguridad,Web,Reabierta,Sofía,
+INC-1031,2026-10-01,Notificaciones,Notificaciones push duplicadas,Media,Datos,Web,Cerrada,Ana,10
+INC-1053,2026-10-01,Carrito,Precio con IVA mal redondeado,Alta,Rendimiento,Web,Cerrada,Javier,11
+INC-1011,2026-10-04,Login,El botón 'Recordarme' no persiste la sesión,Alta,Datos,Android,Resuelta,Sofía,26
+INC-1015,2026-10-04,Login,No se puede iniciar sesión con correo en mayúsculas,Baja,Datos,Web,Cerrada,Lucía,150
+INC-1046,2026-10-04,Búsqueda,Autocompletado lento con más de 3 letras,Alta,Rendimiento,iOS,Abierta,Lucía,
+INC-1003,2026-10-06,Perfil,La fecha de nacimiento acepta fechas futuras,Media,Interfaz,iOS,Resuelta,Sofía,48
+INC-1075,2026-10-06,Perfil,El cambio de correo no pide confirmación,Alta,Datos,Web,Resuelta,Javier,20
+INC-1036,2026-10-09,Búsqueda,Autocompletado lento con más de 3 letras,Crítica,Rendimiento,Android,Cerrada,Luis,7
+INC-1051,2026-10-09,Búsqueda,El filtro de precio no admite decimales,Media,Rendimiento,Web,Cerrada,Sofía,32
+INC-1062,2026-10-09,Notificaciones,Notificación de pedido enviado antes de pagar,Media,Seguridad,Android,Cerrada,Javier,80
+INC-1017,2026-10-10,Pagos,Timeout en la pasarela con tarjetas extranjeras,Baja,Rendimiento,Web,Cerrada,Luis,91
+INC-1009,2026-10-11,Búsqueda,La búsqueda ignora las tildes,Alta,Seguridad,Android,Abierta,Luis,
+INC-1032,2026-10-11,Búsqueda,Ordenar por relevancia no hace nada,Media,Rendimiento,Web,Resuelta,Pablo,74
+INC-1047,2026-10-11,Login,El enlace de recuperar contraseña caduca al instante,Media,Seguridad,Android,Cerrada,Luis,81
+INC-1059,2026-10-13,Carrito,El total no se actualiza al cambiar la cantidad,Media,Rendimiento,iOS,En curso,Luis,
+INC-1014,2026-10-14,Búsqueda,Autocompletado lento con más de 3 letras,Baja,Rendimiento,Android,Cerrada,Sofía,88
+INC-1037,2026-10-14,Notificaciones,Los correos llegan en inglés aunque el idioma es español,Alta,Interfaz,iOS,Resuelta,Lucía,18
+INC-1066,2026-10-15,Notificaciones,Notificación de pedido enviado antes de pagar,Crítica,Funcional,Web,Resuelta,Javier,6
+INC-1007,2026-10-17,Notificaciones,Notificaciones push duplicadas,Media,Rendimiento,iOS,Resuelta,Luis,57
+INC-1065,2026-10-19,Carrito,Se duplica el producto al pulsar dos veces 'Añadir',Media,Rendimiento,Android,En curso,Lucía,
+INC-1045,2026-10-22,Carrito,Se duplica el producto al pulsar dos veces 'Añadir',Alta,Rendimiento,Android,Cerrada,Sofía,12
+INC-1063,2026-10-22,Pagos,Doble cargo al refrescar la página de confirmación,Alta,Interfaz,iOS,Cerrada,Ana,17
+INC-1042,2026-10-23,Búsqueda,El filtro de precio no admite decimales,Baja,Interfaz,Web,Cerrada,Marta,149
+INC-1043,2026-10-23,Notificaciones,Notificaciones push duplicadas,Alta,Interfaz,Android,Cerrada,Marta,17
+INC-1061,2026-10-24,Carrito,El carrito se vacía al cambiar de idioma,Media,Seguridad,iOS,En curso,Ana,
+INC-1071,2026-10-24,Búsqueda,La búsqueda ignora las tildes,Media,Seguridad,Web,En curso,Sofía,
+INC-1019,2026-10-25,Informes,Gráfico de ventas con el eje Y invertido,Alta,Interfaz,iOS,Cerrada,Lucía,37
+INC-1038,2026-10-25,Pagos,Doble cargo al refrescar la página de confirmación,Baja,Rendimiento,Web,Abierta,Ana,
+INC-1039,2026-10-27,Carrito,Se duplica el producto al pulsar dos veces 'Añadir',Media,Datos,iOS,En curso,Sofía,
+INC-1052,2026-10-27,Perfil,La fecha de nacimiento acepta fechas futuras,Media,Interfaz,iOS,Resuelta,Luis,37
+INC-1005,2026-10-29,Carrito,El cupón se aplica dos veces,Media,Seguridad,Web,Cerrada,Lucía,1
+INC-1033,2026-10-29,Carrito,El carrito se vacía al cambiar de idioma,Alta,Funcional,Web,Resuelta,Diego,14
+INC-1008,2026-10-30,Búsqueda,Resultados vacíos con espacios al final,Media,Seguridad,Android,En curso,Javier,
+INC-1064,2026-10-30,Notificaciones,Notificaciones push duplicadas,Crítica,Interfaz,Web,Resuelta,Lucía,1
+INC-1023,2026-10-31,Perfil,La fecha de nacimiento acepta fechas futuras,Media,Seguridad,Web,En curso,Luis,
+INC-1044,2026-10-31,Perfil,La foto de perfil se ve girada en iOS,Media,Interfaz,Web,Abierta,Diego,
+INC-1067,2026-10-31,Carrito,El total no se actualiza al cambiar la cantidad,Media,Funcional,iOS,En curso,Javier,
+INC-1002,2026-11-04,Búsqueda,La búsqueda ignora las tildes,Crítica,Datos,Web,En curso,Javier,
+INC-1057,2026-11-04,Informes,Filtro por fechas incluye un día de más,Media,Seguridad,iOS,Cerrada,Diego,57
+INC-1072,2026-11-06,Informes,Filtro por fechas incluye un día de más,Media,Datos,Android,Resuelta,Diego,62
+INC-1030,2026-11-07,Perfil,La foto de perfil se ve girada en iOS,Crítica,Interfaz,Web,Resuelta,Luis,12
+INC-1080,2026-11-07,Perfil,El cambio de correo no pide confirmación,Media,Datos,Android,Reabierta,Luis,
+INC-1048,2026-11-08,Pagos,El importe en el correo no coincide con el cobrado,Alta,Interfaz,Android,Abierta,Sofía,
+INC-1079,2026-11-08,Carrito,El total no se actualiza al cambiar la cantidad,Media,Interfaz,Web,En curso,Javier,
+INC-1016,2026-11-09,Notificaciones,Los correos llegan en inglés aunque el idioma es español,Alta,Datos,Web,Cerrada,Pablo,17
+INC-1040,2026-11-09,Pagos,Timeout en la pasarela con tarjetas extranjeras,Crítica,Rendimiento,Web,Cerrada,Sofía,8
+INC-1013,2026-11-16,Perfil,Caracteres especiales rompen el nombre,Media,Datos,Web,Resuelta,Luis,71
+INC-1058,2026-11-21,Notificaciones,Notificación de pedido enviado antes de pagar,Media,Seguridad,iOS,Cerrada,Javier,42
+INC-1010,2026-11-23,Carrito,Precio con IVA mal redondeado,Baja,Seguridad,Android,En curso,Diego,
+INC-1077,2026-11-24,Login,El botón 'Recordarme' no persiste la sesión,Media,Datos,Android,En curso,Diego,
+INC-1022,2026-11-25,Notificaciones,No se puede desactivar el boletín,Crítica,Seguridad,Web,En curso,Marta,
+INC-1050,2026-11-25,Carrito,El cupón se aplica dos veces,Media,Seguridad,iOS,Abierta,Marta,
+INC-1076,2026-11-28,Login,Mensaje de error genérico al fallar el 2FA,Media,Seguridad,Android,Cerrada,Ana,18
+INC-1078,2026-11-29,Pagos,Doble cargo al refrescar la página de confirmación,Media,Seguridad,Android,En curso,Lucía,
+INC-1021,2026-11-30,Búsqueda,Resultados vacíos con espacios al final,Media,Funcional,Web,Abierta,Luis,

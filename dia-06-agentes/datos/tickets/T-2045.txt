@@ -1,0 +1,5 @@
+ID: T-2045
+De: marta.p@estudio-arq.example
+Asunto: ¿Cómo añado a un compañero?
+
+Buenas, hemos contratado el plan Equipo y no encuentro dónde invitar a mi compañero. ¿Me podéis indicar los pasos?

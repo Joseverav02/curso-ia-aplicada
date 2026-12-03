@@ -1,0 +1,5 @@
+ID: T-2051
+De: dev@startup-kiwi.example
+Asunto: La API devuelve 500 al crear pedidos con descuentos
+
+POST /api/v2/orders devuelve 500 cuando el pedido incluye un código de descuento con más de 10 caracteres. Sin descuento funciona. Os paso un ejemplo de petición: {"items":[...],"coupon":"NAVIDAD2026EXTRA"}.
